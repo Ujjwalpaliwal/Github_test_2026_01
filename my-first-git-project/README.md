@@ -1,14 +1,26 @@
+
 # My First Git Project
 
 ## Introduction
 
-Hello, I am Ujjwal.
+This is my first Git and GitHub practical project.
 
-I am learning Git and GitHub
-for software development and team collaboration.
+## Project Pages
 
-## Files
+- index.html – Homepage
+- about.html – About information
+- contact.html – Contact page
+- services.html – Services offered
 
-- index.html
-- about.html
-- README.md
+## Services
+
+1. Web Development
+2. App Development
+3. AI/ML Solutions
+
+## Technologies
+
+- HTML
+- CSS
+- Git
+- GitHub
